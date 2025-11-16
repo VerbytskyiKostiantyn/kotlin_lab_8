@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/ctx_bold" android:title="Жирний"/>
+    <item android:id="@+id/ctx_italic" android:title="Курсив"/>
+    <item android:id="@+id/ctx_big" android:title="Великий текст"/>
+    <item android:id="@+id/ctx_small" android:title="Малий текст"/>
+    <item android:id="@+id/ctx_reset" android:title="Скинути"/>
+
+</menu>
